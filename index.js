@@ -272,6 +272,6 @@ function createLetterSpans(text) {
 }
 
 // Initialize the text
-createLetterSpans("CONNECTED   EARTH");
+createLetterSpans("Let's Have Fun");
 loadSVG(svgFilePath); // Load and render SVG file
 

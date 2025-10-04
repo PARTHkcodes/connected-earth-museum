@@ -4,7 +4,11 @@
 body {
   font-family: "Comfortaa", sans-serif;
   text-align: center;
-  background-color: #21201f;
+  background-image: url('assets/images/earth-sunrise-3840x2160-12523.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   color: white;
   height: 100vh;
   display: flex;
